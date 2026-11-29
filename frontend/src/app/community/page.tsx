@@ -278,7 +278,7 @@ export default function CommunityPage() {
                     </div>
 
                     <a
-                      href="/auth/register"
+                      href="/contact"
                       className="w-full py-2.5 rounded-xl bg-forest-green/80 border border-beige/20 text-beige hover:bg-rosy-brown hover:text-forest-green font-mono text-xs uppercase tracking-wider font-semibold flex items-center justify-center gap-1.5 transition-all"
                     >
                       <span>Join This Circle</span>
@@ -403,16 +403,10 @@ export default function CommunityPage() {
 
             <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
               <a
-                href="/auth/register"
+                href="/contact"
                 className="w-full sm:w-auto px-8 py-4 rounded-full bg-rosy-brown text-forest-green font-bold text-xs uppercase tracking-wider hover:bg-rosy-brown/90 shadow-xl transition-all"
               >
-                Create Student Account
-              </a>
-              <a
-                href="/dashboard"
-                className="w-full sm:w-auto px-8 py-4 rounded-full border border-beige/30 text-beige hover:border-beige font-mono text-xs uppercase tracking-wider transition-all"
-              >
-                Sign In to Portal
+                Get in Touch
               </a>
             </div>
           </div>

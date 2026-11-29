@@ -132,7 +132,7 @@ export default function TeamShowcaseSection() {
                 </a>
 
                 <a
-                  href="/dashboard/mentors"
+                  href="/contact"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-beige/30 text-beige hover:border-beige font-mono text-xs uppercase tracking-wider transition-all"
                 >
                   <Calendar className="w-3.5 h-3.5 text-moss-green" />
@@ -328,7 +328,7 @@ export default function TeamShowcaseSection() {
                   Close
                 </button>
                 <a
-                  href="/dashboard/mentors"
+                  href="/contact"
                   className="px-6 py-2.5 rounded-full bg-rosy-brown text-forest-green font-bold text-xs uppercase tracking-wider flex items-center gap-2"
                 >
                   <span>Request 1-on-1</span>

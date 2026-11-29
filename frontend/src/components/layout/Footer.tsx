@@ -84,36 +84,8 @@ export default function Footer() {
           {/* Student Product Suite Column */}
           <div className="lg:col-span-4 space-y-4">
             <h4 className="text-xs font-mono uppercase tracking-widest text-moss-green font-bold">
-              Student Platform
+              Stay Connected
             </h4>
-            <ul className="space-y-2.5 text-sm">
-              <li>
-                <Link href="/dashboard" className="text-beige/75 hover:text-rosy-brown transition-colors flex items-center gap-2">
-                  <span>Student Dashboard</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] bg-rosy-brown/20 text-rosy-brown">Live</span>
-                </Link>
-              </li>
-              <li>
-                <Link href="/dashboard/ai-companion" className="text-beige/75 hover:text-rosy-brown transition-colors">
-                  AI Project Companion
-                </Link>
-              </li>
-              <li>
-                <Link href="/dashboard/roadmap" className="text-beige/75 hover:text-rosy-brown transition-colors">
-                  Personalized Learning Roadmaps
-                </Link>
-              </li>
-              <li>
-                <Link href="/dashboard/projects" className="text-beige/75 hover:text-rosy-brown transition-colors">
-                  Curated Project Matchmaker
-                </Link>
-              </li>
-              <li>
-                <Link href="/dashboard/mentors" className="text-beige/75 hover:text-rosy-brown transition-colors">
-                  1-on-1 Mentor Discovery & Booking
-                </Link>
-              </li>
-            </ul>
 
             <div className="pt-4">
               <span className="text-xs font-mono text-beige/50 block mb-2">Follow INSPIVIA:</span>

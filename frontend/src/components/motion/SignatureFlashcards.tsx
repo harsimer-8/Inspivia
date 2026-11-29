@@ -99,13 +99,6 @@ export default function SignatureFlashcards() {
 
           <div className="flex items-center gap-4 w-full md:w-auto">
             <a
-              href="/dashboard/ai-companion"
-              className="w-full md:w-auto text-center px-6 py-3 rounded-full bg-rosy-brown text-forest-green font-semibold text-sm hover:bg-rosy-brown/90 transition-all flex items-center justify-center gap-2 shadow-lg"
-            >
-              <span>Talk to the AI Companion</span>
-              <ArrowRight className="w-4 h-4" />
-            </a>
-            <a
               href="/services"
               className="w-full md:w-auto text-center px-6 py-3 rounded-full border border-beige/30 text-beige text-sm hover:border-beige transition-all"
             >
