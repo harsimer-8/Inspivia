@@ -203,13 +203,6 @@ export default function HorizontalProjectSlider() {
               </div>
 
               <div className="flex flex-wrap items-center justify-end gap-3 pt-6 border-t border-beige/10">
-                <a
-                  href="/dashboard/ai-companion"
-                  className="px-5 py-2.5 rounded-full bg-forest-green/60 text-beige text-xs hover:bg-forest-green border border-beige/20 transition-all flex items-center gap-2"
-                >
-                  <Sparkles className="w-3.5 h-3.5 text-rosy-brown" />
-                  <span>Build Similar with the AI Companion</span>
-                </a>
                 {activeModalProject.githubUrl && (
                   <a
                     href={activeModalProject.githubUrl}

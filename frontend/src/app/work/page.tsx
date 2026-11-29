@@ -72,16 +72,10 @@ export default function WorkPage() {
 
             <div className="flex flex-col sm:flex-row items-center gap-3 w-full md:w-auto">
               <a
-                href="/auth/register"
+                href="/contact"
                 className="w-full sm:w-auto px-7 py-3.5 rounded-full bg-rosy-brown text-forest-green font-bold text-xs uppercase tracking-wider hover:bg-rosy-brown/90 shadow-xl transition-all text-center"
               >
                 Start Your Project
-              </a>
-              <a
-                href="/dashboard/roadmap"
-                className="w-full sm:w-auto px-6 py-3.5 rounded-full border border-beige/30 text-beige hover:border-beige font-mono text-xs uppercase tracking-wider transition-all text-center"
-              >
-                Explore Roadmaps
               </a>
             </div>
           </div>

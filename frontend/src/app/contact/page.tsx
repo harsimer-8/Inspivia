@@ -231,16 +231,6 @@ export default function ContactPage() {
                     </p>
                   </div>
                 </div>
-
-                <div className="pt-4 border-t border-beige/10">
-                  <a
-                    href="/dashboard/ai-companion"
-                    className="w-full py-3 rounded-xl bg-forest-green/80 border border-beige/20 text-beige hover:border-rosy-brown text-xs font-mono flex items-center justify-center gap-2 transition-colors"
-                  >
-                    <Sparkles className="w-3.5 h-3.5 text-rosy-brown" />
-                    <span>Ask the AI Companion Instantly</span>
-                  </a>
-                </div>
               </div>
             </div>
           </div>

@@ -1,0 +1,9 @@
+[33mc88a4d5[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeature/frontend-backend-integration[m[33m)[m Align frontend with implemented auth API: structured errors, EMAIL_NOT_VERIFIED, student profile in /me
+ docs/05-frontend-integration.md                   | 58 [32m++++++++++[m[31m----------[m
+ frontend/src/app/api/auth/login/route.ts          |  6 [32m++[m[31m-[m
+ frontend/src/app/api/auth/me/route.ts             | 33 [32m+++++++++[m[31m---[m
+ frontend/src/app/api/auth/reset-password/route.ts |  4 [32m+[m[31m-[m
+ frontend/src/app/api/auth/verify-email/route.ts   |  4 [32m+[m[31m-[m
+ frontend/src/lib/server/authContract.ts           | 65 [32m++++++++++++++++[m[31m-------[m
+ frontend/src/lib/server/backend.ts                | 37 [32m++++++++[m[31m-----[m
+ 7 files changed, 131 insertions(+), 76 deletions(-)

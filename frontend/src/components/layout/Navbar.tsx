@@ -4,9 +4,7 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import InspiviaLogo from "@/components/ui/InspiviaLogo";
-import { Menu, X, ArrowRight, UserCheck, LayoutDashboard } from "lucide-react";
-import { fetchCurrentUser } from "@/lib/api";
-import type { SessionUser } from "@/lib/types";
+import { Menu, X } from "lucide-react";
 
 export const NAV_LINKS = [
   { href: "/", label: "Home" },
@@ -22,7 +20,6 @@ export default function Navbar() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [studentUser, setStudentUser] = useState<SessionUser | null>(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -30,9 +27,6 @@ export default function Navbar() {
     };
 
     window.addEventListener("scroll", handleScroll);
-
-    // Check if user is logged in (never redirects on the public site)
-    fetchCurrentUser().then(setStudentUser);
 
     return () => window.removeEventListener("scroll", handleScroll);
   }, [pathname]);
@@ -77,27 +71,6 @@ export default function Navbar() {
           })}
         </nav>
 
-        {/* Dynamic User Action (Sign In vs Student Portal) */}
-        <div className="hidden lg:flex items-center gap-3">
-          {studentUser ? (
-            <Link
-              href="/dashboard"
-              className="px-5 py-2 rounded-full bg-rosy-brown text-forest-green font-semibold text-xs hover:bg-rosy-brown/90 transition-all flex items-center gap-2 shadow-md"
-            >
-              <LayoutDashboard className="w-3.5 h-3.5" />
-              <span>Student Portal</span>
-            </Link>
-          ) : (
-            <Link
-              href="/auth/login"
-              className="px-5 py-2 rounded-full bg-rosy-brown text-forest-green font-semibold text-xs hover:bg-rosy-brown/90 transition-all flex items-center gap-2 shadow-md"
-            >
-              <span>Sign In</span>
-              <ArrowRight className="w-3.5 h-3.5" />
-            </Link>
-          )}
-        </div>
-
         {/* Mobile Hamburger Toggle */}
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -130,33 +103,6 @@ export default function Navbar() {
               );
             })}
           </nav>
-
-          <div className="pt-8 border-t border-beige/10 space-y-3">
-            {studentUser ? (
-              <Link
-                href="/dashboard"
-                className="w-full text-center py-3.5 rounded-2xl bg-rosy-brown text-forest-green font-semibold text-sm flex items-center justify-center gap-2 shadow-lg"
-              >
-                <LayoutDashboard className="w-4 h-4" />
-                <span>Go to Student Portal ({studentUser.name.split(" ")[0]})</span>
-              </Link>
-            ) : (
-              <div className="grid grid-cols-2 gap-3">
-                <Link
-                  href="/auth/login"
-                  className="text-center py-3.5 rounded-2xl border border-beige/20 text-beige font-medium text-sm hover:border-beige"
-                >
-                  Sign In
-                </Link>
-                <Link
-                  href="/auth/register"
-                  className="text-center py-3.5 rounded-2xl bg-rosy-brown text-forest-green font-semibold text-sm hover:bg-rosy-brown/90 shadow-md"
-                >
-                  Register
-                </Link>
-              </div>
-            )}
-          </div>
         </div>
       )}
     </header>

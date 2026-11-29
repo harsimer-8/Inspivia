@@ -510,10 +510,10 @@ export default function AboutPage() {
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a
-                href="/auth/register"
+                href="/contact"
                 className="w-full sm:w-auto px-8 py-4 rounded-full bg-rosy-brown text-forest-green font-bold text-xs uppercase tracking-wider hover:bg-rosy-brown/90 shadow-xl transition-all flex items-center justify-center gap-2"
               >
-                <span>Register as Student</span>
+                <span>Get in Touch</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
 
@@ -524,12 +524,6 @@ export default function AboutPage() {
                 Meet Wallabhi Saxena & Mentors
               </a>
 
-              <a
-                href="/dashboard/roadmap"
-                className="w-full sm:w-auto px-8 py-4 rounded-full bg-midnight-green/50 border border-beige/20 text-beige font-medium text-xs uppercase tracking-wider hover:border-rosy-brown hover:text-rosy-brown transition-all"
-              >
-                View Roadmaps
-              </a>
             </div>
           </div>
         </section>

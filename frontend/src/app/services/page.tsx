@@ -316,16 +316,10 @@ export default function ServicesPage() {
 
             <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
               <a
-                href="/auth/register"
+                href="/contact"
                 className="w-full sm:w-auto px-8 py-4 rounded-full bg-rosy-brown text-forest-green font-bold text-sm hover:bg-rosy-brown/90 shadow-xl transition-all"
               >
-                Join the Platform
-              </a>
-              <a
-                href="/dashboard/roadmap"
-                className="w-full sm:w-auto px-8 py-4 rounded-full border border-beige/30 text-beige font-medium text-sm hover:border-beige transition-all"
-              >
-                Browse Roadmaps First
+                Get in Touch
               </a>
             </div>
           </div>

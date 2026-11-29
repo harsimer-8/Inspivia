@@ -65,20 +65,13 @@ export default function HomePage() {
               {/* Dual Action CTAs */}
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
                 <a
-                  href="/dashboard/roadmap"
+                  href="/services"
                   className="px-8 py-4 rounded-full bg-rosy-brown text-forest-green font-bold text-sm hover:bg-rosy-brown/90 shadow-[0_12px_30px_rgba(211,150,140,0.35)] transition-all flex items-center justify-center gap-2.5 group"
                 >
-                  <span>Explore Roadmaps</span>
+                  <span>Explore Services</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </a>
 
-                <a
-                  href="/dashboard/ai-companion"
-                  className="px-8 py-4 rounded-full bg-midnight-green/70 border border-beige/25 text-beige hover:border-rosy-brown hover:text-rosy-brown font-medium text-sm transition-all flex items-center justify-center gap-2 backdrop-blur-sm"
-                >
-                  <Sparkles className="w-4 h-4 text-rosy-brown" />
-                  <span>Brainstorm with the AI Companion</span>
-                </a>
               </div>
 
               {/* Trust Badge */}
@@ -264,16 +257,6 @@ export default function HomePage() {
                     <p className="text-xs text-beige/70 mt-1">Debugs Next.js and embedded C++ errors instantly.</p>
                   </div>
                 </div>
-
-                <div className="pt-4">
-                  <a
-                    href="/dashboard/ai-companion"
-                    className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-rosy-brown text-forest-green font-bold text-sm hover:bg-rosy-brown/90 shadow-lg transition-all"
-                  >
-                    <span>Launch AI Companion Chat</span>
-                    <ArrowRight className="w-4 h-4" />
-                  </a>
-                </div>
               </div>
 
               {/* Interactive Mock Terminal Preview */}
@@ -398,16 +381,16 @@ export default function HomePage() {
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a
-                href="/auth/register"
+                href="/contact"
                 className="w-full sm:w-auto px-8 py-4 rounded-full bg-rosy-brown text-forest-green font-bold text-sm hover:bg-rosy-brown/90 shadow-xl transition-all"
               >
-                Join Inspivia Platform
+                Get in Touch
               </a>
               <a
-                href="/dashboard/roadmap"
+                href="/services"
                 className="w-full sm:w-auto px-8 py-4 rounded-full border border-beige/30 text-beige font-medium text-sm hover:border-beige transition-all"
               >
-                Browse Roadmaps
+                Explore Services
               </a>
             </div>
           </div>
