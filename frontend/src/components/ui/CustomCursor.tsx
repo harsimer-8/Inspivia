@@ -68,7 +68,7 @@ export default function CustomCursor() {
           y: cursorY,
           width: isHovered ? 44 : 26,
           height: isHovered ? 44 : 26,
-          backgroundColor: isHovered ? "rgba(211, 150, 140, 0.12)" : "transparent",
+          backgroundColor: isHovered ? "rgba(232,75,11, 0.12)" : "transparent",
         }}
         transition={{ type: "spring", damping: 20, stiffness: 250 }}
       />

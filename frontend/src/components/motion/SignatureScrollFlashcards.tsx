@@ -184,8 +184,8 @@ function ScrollFlashcardNode({
             <div
               className="w-10 h-10 rounded-xl flex items-center justify-center font-bold text-sm shadow-md"
               style={{
-                backgroundColor: card.textColor === "#0A3323" ? "#0A3323" : "#F7F4D5",
-                color: card.textColor === "#0A3323" ? "#F7F4D5" : "#0A3323",
+                backgroundColor: card.textColor === "#FFF1E8" ? "#FFF1E8" : "#35130D",
+                color: card.textColor === "#FFF1E8" ? "#35130D" : "#FFF1E8",
               }}
             >
               <Icon className="w-5 h-5" />

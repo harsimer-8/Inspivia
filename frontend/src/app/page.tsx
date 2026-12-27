@@ -66,7 +66,7 @@ export default function HomePage() {
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
                 <a
                   href="/services"
-                  className="px-8 py-4 rounded-full bg-rosy-brown text-forest-green font-bold text-sm hover:bg-rosy-brown/90 shadow-[0_12px_30px_rgba(211,150,140,0.35)] transition-all flex items-center justify-center gap-2.5 group"
+                  className="px-8 py-4 rounded-full bg-rosy-brown text-forest-green font-bold text-sm hover:bg-rosy-brown/90 shadow-[0_12px_30px_rgba(232,75,11,0.35)] transition-all flex items-center justify-center gap-2.5 group"
                 >
                   <span>Explore Services</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -96,7 +96,7 @@ export default function HomePage() {
         {/* ========================================================
             2. PLATFORM STATISTICS (AUTHENTIC COHORT METRICS)
             ======================================================== */}
-        <section className="py-20 bg-[#08291c] border-y border-beige/10">
+        <section className="py-20 bg-[#FBE6DA] border-y border-beige/10">
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
               {PLATFORM_STATS.map((stat, idx) => (
@@ -132,7 +132,7 @@ export default function HomePage() {
         {/* ========================================================
             4. THE FOUR PILLARS / SERVICES
             ======================================================== */}
-        <section id="services" className="py-28 md:py-36 bg-[#072419] relative">
+        <section id="services" className="py-28 md:py-36 bg-[#F8DCCB] relative">
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
               <div>
@@ -370,7 +370,7 @@ export default function HomePage() {
         {/* ========================================================
             8. FINAL IMMERSIVE CALL TO ACTION
             ======================================================== */}
-        <section className="py-24 bg-[#08291c] border-t border-beige/10 relative">
+        <section className="py-24 bg-[#FBE6DA] border-t border-beige/10 relative">
           <div className="max-w-5xl mx-auto px-6 text-center">
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-serif font-bold text-beige tracking-tight mb-6">
               Stop Hesitating. <span className="italic text-rosy-brown">Start Building</span> Today.

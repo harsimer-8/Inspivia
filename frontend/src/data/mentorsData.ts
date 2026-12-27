@@ -31,7 +31,7 @@ export const MENTORS_LIST: MentorProfile[] = [
     availableDays: ["Monday", "Wednesday", "Saturday"],
     sessionSlots: ["4:00 PM - 5:00 PM", "6:30 PM - 7:30 PM", "8:00 PM - 9:00 PM"],
     skills: ["Project Ideation", "Patents", "Career Strategy", "Architecture Review"],
-    accentColor: "#D3968C",
+    accentColor: "#E84B0B",
     isFounder: true,
   },
   {
@@ -48,7 +48,7 @@ export const MENTORS_LIST: MentorProfile[] = [
     availableDays: ["Tuesday", "Thursday", "Sunday"],
     sessionSlots: ["5:00 PM - 6:00 PM", "7:00 PM - 8:00 PM"],
     skills: ["PyTorch", "Computer Vision", "Wireless Communications", "Signal Processing"],
-    accentColor: "#105666",
+    accentColor: "#F8DCCB",
   },
   {
     id: "pratiksha-khare",
@@ -64,7 +64,7 @@ export const MENTORS_LIST: MentorProfile[] = [
     availableDays: ["Monday", "Friday", "Saturday"],
     sessionSlots: ["3:30 PM - 4:30 PM", "6:00 PM - 7:00 PM"],
     skills: ["React & Next.js", "Node.js", "PostgreSQL", "API Security"],
-    accentColor: "#839958",
+    accentColor: "#C83E0A",
   },
   {
     id: "archi-gupta",
@@ -80,7 +80,7 @@ export const MENTORS_LIST: MentorProfile[] = [
     availableDays: ["Wednesday", "Saturday", "Sunday"],
     sessionSlots: ["4:30 PM - 5:30 PM", "7:30 PM - 8:30 PM"],
     skills: ["ESP32", "C / C++", "Circuit Design", "MQTT Telemetry"],
-    accentColor: "#0A3323",
+    accentColor: "#FFF1E8",
   },
   {
     id: "tanishka-awasthi",
@@ -96,6 +96,6 @@ export const MENTORS_LIST: MentorProfile[] = [
     availableDays: ["Thursday", "Friday", "Sunday"],
     sessionSlots: ["5:30 PM - 6:30 PM", "8:00 PM - 9:00 PM"],
     skills: ["Tailwind CSS", "Framer Motion", "UI/UX Systems", "Portfolio Strategy"],
-    accentColor: "#D3968C",
+    accentColor: "#E84B0B",
   },
 ];

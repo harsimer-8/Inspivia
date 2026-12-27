@@ -108,7 +108,7 @@ export default function Preloader({ onComplete }: PreloaderProps) {
   }, [onComplete]);
 
   const brandChars = ["i", "n", "s", "p", "i", "v", "i", "a"];
-  const dotColors = ["#D3968C", null, null, null, "#839958", null, "#D3968C", null];
+  const dotColors = ["#E84B0B", null, null, null, "#C83E0A", null, "#E84B0B", null];
 
   return (
     <div
@@ -145,7 +145,7 @@ export default function Preloader({ onComplete }: PreloaderProps) {
                   <span
                     className="absolute top-[0.06em] left-1/2 -translate-x-1/2 w-[0.18em] h-[0.18em] rounded-full"
                     style={{
-                      backgroundColor: dotColors[idx] || "#D3968C",
+                      backgroundColor: dotColors[idx] || "#E84B0B",
                     }}
                   />
                 </span>

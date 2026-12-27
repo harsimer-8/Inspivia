@@ -3,11 +3,11 @@
 @tailwind utilities;
 
 :root {
-  --color-forest-green: #0A3323;
-  --color-moss-green: #839958;
-  --color-beige: #F7F4D5;
-  --color-rosy-brown: #D3968C;
-  --color-midnight-green: #105666;
+  --color-forest-green: #FFF1E8;
+  --color-moss-green: #C83E0A;
+  --color-beige: #35130D;
+  --color-rosy-brown: #E84B0B;
+  --color-midnight-green: #F8DCCB;
 }
 
 * {
@@ -85,24 +85,24 @@ body {
 
 /* Glassmorphism Classes */
 .glass-panel-dark {
-  background: rgba(10, 51, 35, 0.75);
+  background: rgba(255,241,232, 0.75);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(247, 244, 213, 0.12);
+  border: 1px solid rgba(53,19,13, 0.12);
 }
 
 .glass-panel-midnight {
-  background: rgba(16, 86, 102, 0.65);
+  background: rgba(248,220,203, 0.65);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(247, 244, 213, 0.15);
+  border: 1px solid rgba(53,19,13, 0.15);
 }
 
 .glass-panel-light {
-  background: rgba(247, 244, 213, 0.92);
+  background: rgba(53,19,13, 0.92);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(10, 51, 35, 0.12);
+  border: 1px solid rgba(255,241,232, 0.12);
 }
 
 /* Marquee Utilities */

@@ -12,10 +12,10 @@ export default function Footer() {
   };
 
   return (
-    <footer className="relative bg-[#072419] text-beige pt-20 pb-12 border-t border-beige/10 overflow-hidden">
+    <footer className="relative bg-[#F8DCCB] text-beige pt-20 pb-12 border-t border-beige/10 overflow-hidden">
       {/* Background Architectural Grid Lines */}
       <div className="absolute inset-0 pointer-events-none opacity-5">
-        <div className="w-full h-full bg-[radial-gradient(#F7F4D5_1px,transparent_1px)] [background-size:24px_24px]" />
+        <div className="w-full h-full bg-[radial-gradient(#35130D_1px,transparent_1px)] [background-size:24px_24px]" />
       </div>
 
       <div className="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">

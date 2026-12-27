@@ -23,7 +23,7 @@ const NETWORK_NODES: NodePoint[] = [
     x: 50,
     y: 48,
     discipline: "Core Project Coordination Hub",
-    color: "#F7F4D5",
+    color: "#35130D",
     activity: "Super 50 Milestone Synchronizer",
   },
   {
@@ -33,7 +33,7 @@ const NETWORK_NODES: NodePoint[] = [
     x: 32,
     y: 28,
     discipline: "Hardware & IoT Firmware",
-    color: "#D3968C",
+    color: "#E84B0B",
     activity: "Reviewing ESP32 MQTT PR #14",
   },
   {
@@ -43,7 +43,7 @@ const NETWORK_NODES: NodePoint[] = [
     x: 68,
     y: 28,
     discipline: "Computer Vision & Medical AI",
-    color: "#839958",
+    color: "#C83E0A",
     activity: "Grad-CAM Validation Office Hour",
   },
   {
@@ -53,7 +53,7 @@ const NETWORK_NODES: NodePoint[] = [
     x: 50,
     y: 80,
     discipline: "Next.js & Distributed Systems",
-    color: "#105666",
+    color: "#F8DCCB",
     activity: "NextYou Portfolio Deployments",
   },
   {
@@ -63,7 +63,7 @@ const NETWORK_NODES: NodePoint[] = [
     x: 20,
     y: 45,
     discipline: "Embedded Systems Track",
-    color: "#839958",
+    color: "#C83E0A",
     activity: "Debugging Breadboard I2C Sensor",
   },
   {
@@ -73,7 +73,7 @@ const NETWORK_NODES: NodePoint[] = [
     x: 25,
     y: 72,
     discipline: "Full-Stack Web Track",
-    color: "#D3968C",
+    color: "#E84B0B",
     activity: "Drafting Schema with the AI Companion",
   },
   {
@@ -83,7 +83,7 @@ const NETWORK_NODES: NodePoint[] = [
     x: 78,
     y: 45,
     discipline: "Deep Learning Diagnostic",
-    color: "#D3968C",
+    color: "#E84B0B",
     activity: "Training PyTorch CNN Model",
   },
   {
@@ -93,7 +93,7 @@ const NETWORK_NODES: NodePoint[] = [
     x: 75,
     y: 72,
     discipline: "Verilog HDL & DSP",
-    color: "#839958",
+    color: "#C83E0A",
     activity: "Writing ModelSim Testbench",
   },
 ];
@@ -143,7 +143,7 @@ export default function CommunityNetworkVisual() {
       </div>
 
       {/* Main SVG Constellation Canvas */}
-      <div className="relative w-full h-[380px] sm:h-[460px] rounded-2xl bg-[#072419] border border-beige/10 overflow-hidden flex items-center justify-center">
+      <div className="relative w-full h-[380px] sm:h-[460px] rounded-2xl bg-[#F8DCCB] border border-beige/10 overflow-hidden flex items-center justify-center">
         {/* Architectural Radial Background Glow */}
         <div className="absolute inset-0 bg-radial from-midnight-green/40 via-transparent to-transparent pointer-events-none" />
 
@@ -161,7 +161,7 @@ export default function CommunityNetworkVisual() {
                   y1={`${src.y}%`}
                   x2={`${dst.x}%`}
                   y2={`${dst.y}%`}
-                  stroke="#F7F4D5"
+                  stroke="#35130D"
                   strokeOpacity="0.18"
                   strokeWidth="1.5"
                   strokeDasharray="4 4"
@@ -200,7 +200,7 @@ export default function CommunityNetworkVisual() {
                     : "w-8 h-8 sm:w-10 sm:h-10 text-forest-green border border-beige/40"
                 } ${isSelected ? "ring-4 ring-rosy-brown" : "opacity-90 group-hover:opacity-100"}`}
                 style={{
-                  backgroundColor: isHub ? "#F7F4D5" : node.color,
+                  backgroundColor: isHub ? "#35130D" : node.color,
                 }}
               >
                 {isHub ? (

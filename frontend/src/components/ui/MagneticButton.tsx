@@ -42,9 +42,9 @@ export default function MagneticButton({
 
   const variantStyles = {
     primary:
-      "bg-rosy-brown text-forest-green hover:bg-rosy-brown/90 shadow-[0_10px_25px_-5px_rgba(211,150,140,0.3)] font-semibold",
+      "bg-rosy-brown text-forest-green hover:bg-rosy-brown/90 shadow-[0_10px_25px_-5px_rgba(232,75,11,0.3)] font-semibold",
     secondary:
-      "bg-moss-green text-beige hover:bg-moss-green/90 shadow-[0_10px_25px_-5px_rgba(131,153,88,0.3)] font-medium",
+      "bg-moss-green text-beige hover:bg-moss-green/90 shadow-[0_10px_25px_-5px_rgba(200,62,10,0.3)] font-medium",
     outline:
       "border border-beige/30 text-beige hover:border-rosy-brown hover:text-rosy-brown bg-transparent",
     ghost:

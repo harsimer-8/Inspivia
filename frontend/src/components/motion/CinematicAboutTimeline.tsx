@@ -46,10 +46,10 @@ const TIMELINE_CARDS: TimelineCard[] = [
     expertReflection:
       "Wallabhi listened and realized this wasn't one student's hesitation — it was the collective, unspoken plea of an entire generation of engineering students.",
     badge: "The Spark of Inquiry",
-    bgToken: "#105666",
-    textColor: "#F7F4D5",
-    accentColor: "#D3968C",
-    borderColor: "rgba(247, 244, 213, 0.2)",
+    bgToken: "#F8DCCB",
+    textColor: "#35130D",
+    accentColor: "#E84B0B",
+    borderColor: "rgba(53,19,13, 0.2)",
     icon: HelpCircle,
   },
   {
@@ -67,10 +67,10 @@ const TIMELINE_CARDS: TimelineCard[] = [
     expertReflection:
       "If we could connect experts who have already navigated the minefield with juniors eager to take their first step, confusion would turn into momentum.",
     badge: "The Diagnostic Shift",
-    bgToken: "#839958",
-    textColor: "#0A3323",
-    accentColor: "#0A3323",
-    borderColor: "rgba(10, 51, 35, 0.3)",
+    bgToken: "#C83E0A",
+    textColor: "#FFF1E8",
+    accentColor: "#FFF1E8",
+    borderColor: "rgba(255,241,232, 0.3)",
     icon: Lightbulb,
   },
   {
@@ -88,10 +88,10 @@ const TIMELINE_CARDS: TimelineCard[] = [
     expertReflection:
       "To bridge this chasm, we didn't need another generic ed-tech portal. We needed a living ecosystem of personalized roadmaps, direct human guidance, and intelligent AI companion tools.",
     badge: "The Structural Chasm",
-    bgToken: "#0A3323",
-    textColor: "#F7F4D5",
-    accentColor: "#839958",
-    borderColor: "rgba(211, 150, 140, 0.35)",
+    bgToken: "#FFF1E8",
+    textColor: "#35130D",
+    accentColor: "#C83E0A",
+    borderColor: "rgba(232,75,11, 0.35)",
     icon: AlertTriangle,
   },
   {
@@ -109,10 +109,10 @@ const TIMELINE_CARDS: TimelineCard[] = [
     expertReflection:
       "INSPIVIA exists so that no student ever has to ask 'Where do I begin?' in silence again.",
     badge: "The Inspivia Movement",
-    bgToken: "#D3968C",
-    textColor: "#0A3323",
-    accentColor: "#0A3323",
-    borderColor: "rgba(10, 51, 35, 0.3)",
+    bgToken: "#E84B0B",
+    textColor: "#FFF1E8",
+    accentColor: "#FFF1E8",
+    borderColor: "rgba(255,241,232, 0.3)",
     icon: Rocket,
   },
 ];
@@ -240,8 +240,8 @@ function CinematicCard({
             <div
               className="w-12 h-12 rounded-2xl flex items-center justify-center shadow-md font-bold"
               style={{
-                backgroundColor: card.textColor === "#0A3323" ? "#0A3323" : "#F7F4D5",
-                color: card.textColor === "#0A3323" ? "#F7F4D5" : "#0A3323",
+                backgroundColor: card.textColor === "#FFF1E8" ? "#FFF1E8" : "#35130D",
+                color: card.textColor === "#FFF1E8" ? "#35130D" : "#FFF1E8",
               }}
             >
               <Icon className="w-6 h-6" />

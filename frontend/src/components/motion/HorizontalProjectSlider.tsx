@@ -73,7 +73,7 @@ export default function HorizontalProjectSlider() {
             onClick={() => setActiveModalProject(project)}
             className="shrink-0 w-[320px] sm:w-[380px] md:w-[440px] snap-start rounded-3xl p-7 md:p-8 border border-beige/15 hover:border-rosy-brown/60 transition-all duration-300 cursor-pointer group flex flex-col justify-between"
             style={{
-              backgroundColor: project.paletteBg === "#0A3323" ? "rgba(10, 51, 35, 0.85)" : "rgba(16, 86, 102, 0.75)",
+              backgroundColor: project.paletteBg === "#FFF1E8" ? "rgba(255,241,232, 0.85)" : "rgba(248,220,203, 0.75)",
             }}
           >
             <div>

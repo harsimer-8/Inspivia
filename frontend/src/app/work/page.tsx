@@ -57,7 +57,7 @@ export default function WorkPage() {
           {/* ========================================================
               3. INVITATION CTA: SHIP YOUR PROJECT NEXT
               ======================================================== */}
-          <div className="mt-28 p-8 md:p-14 rounded-3xl bg-[#08291c] border border-beige/15 flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left relative overflow-hidden">
+          <div className="mt-28 p-8 md:p-14 rounded-3xl bg-[#FBE6DA] border border-beige/15 flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left relative overflow-hidden">
             <div className="space-y-3 max-w-xl">
               <span className="text-xs font-mono uppercase tracking-widest text-moss-green font-bold">
                 Join the Next Cohort

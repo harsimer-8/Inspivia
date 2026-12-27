@@ -96,7 +96,7 @@ export default function ServicesPage() {
         {/* ========================================================
             3. HOW THE 4 PILLARS INTERLOCK (THE STUDENT JOURNEY)
             ======================================================== */}
-        <section className="py-24 bg-[#08291c] border-y border-beige/10 relative">
+        <section className="py-24 bg-[#FBE6DA] border-y border-beige/10 relative">
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <div className="max-w-3xl mb-16">
               <span className="text-xs font-mono uppercase tracking-widest text-rosy-brown font-bold block mb-3">
@@ -244,7 +244,7 @@ export default function ServicesPage() {
         {/* ========================================================
             5. SERVICES FAQ ACCORDION
             ======================================================== */}
-        <section className="py-24 bg-[#08291c] border-t border-beige/10 relative">
+        <section className="py-24 bg-[#FBE6DA] border-t border-beige/10 relative">
           <div className="max-w-4xl mx-auto px-6">
             <div className="text-center mb-16">
               <span className="text-xs font-mono uppercase tracking-widest text-rosy-brown font-bold block mb-3">

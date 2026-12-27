@@ -165,7 +165,7 @@ export default function WorkShowcaseSection() {
                   className="shrink-0 w-[330px] sm:w-[400px] md:w-[460px] snap-start rounded-3xl border border-beige/20 hover:border-rosy-brown/70 transition-all duration-300 cursor-pointer group flex flex-col justify-between overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.35)]"
                   style={{
                     backgroundColor:
-                      project.paletteBg === "#0A3323" ? "rgba(10, 51, 35, 0.9)" : "rgba(16, 86, 102, 0.85)",
+                      project.paletteBg === "#FFF1E8" ? "rgba(255,241,232, 0.9)" : "rgba(248,220,203, 0.85)",
                   }}
                 >
                   {/* Large Image / Procedural Artwork Frame */}
@@ -317,7 +317,7 @@ export default function WorkShowcaseSection() {
                       className="absolute top-3 right-3 px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-wider font-bold shadow"
                       style={{
                         backgroundColor: camp.accentColor,
-                        color: "#0A3323",
+                        color: "#FFF1E8",
                       }}
                     >
                       {camp.badge}

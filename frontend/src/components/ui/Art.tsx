@@ -2,11 +2,11 @@ import React from "react";
 
 /** Brand color constants for procedural artwork. */
 const C = {
-  forest: "#0A3323",
-  moss: "#839958",
-  beige: "#F7F4D5",
-  rosy: "#D3968C",
-  midnight: "#105666",
+  forest: "#FFF1E8",
+  moss: "#C83E0A",
+  beige: "#35130D",
+  rosy: "#E84B0B",
+  midnight: "#F8DCCB",
 };
 
 /**

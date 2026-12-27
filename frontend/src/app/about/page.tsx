@@ -35,28 +35,28 @@ export default function AboutPage() {
       title: "Diagnostic Skill Mapping",
       summary: "Before opening an editor, we diagnose what you actually want to build and eliminate the fear of choosing the 'wrong' technology.",
       detail: "We evaluate your current semester, comfort level with foundational logic, and match you with one clear anchor domain (Web, AI/ML, IoT, or VLSI).",
-      accent: "#D3968C",
+      accent: "#E84B0B",
     },
     {
       number: "02",
       title: "Curated Milestone Roadmaps",
       summary: "Syllabi are 20 years old; YouTube playlists are 50 hours long. We provide high-leverage weekly roadmaps designed by experts who shipped.",
       detail: "Each roadmap contains exact weekly deliverables, curated architectural notes, and zero tutorial fluff.",
-      accent: "#839958",
+      accent: "#C83E0A",
     },
     {
       number: "03",
       title: "One-on-One Mentorship + AI Companion",
       summary: "A human mentor for empathy, accountability, and code reviews; an AI Companion for 24/7 instant debugging and schema architecture.",
       detail: "You are never stranded on a compiler bug at midnight or left wondering how to connect your sensors.",
-      accent: "#105666",
+      accent: "#F8DCCB",
     },
     {
       number: "04",
       title: "Proof-of-Work Accountability",
       summary: "We judge learning by working code, physical breadboard telemetry, GitHub documentation, and patent drafts.",
       detail: "In the tradition of the Super 50 cohort, 100% of scholars finish with deployable prototypes ready for recruiters.",
-      accent: "#D3968C",
+      accent: "#E84B0B",
     },
   ];
 
@@ -67,8 +67,8 @@ export default function AboutPage() {
       tagline: "Never feel foolish for asking the first question.",
       description:
         "Every expert was once a confused junior staring at an empty terminal. We build an environment where doubts are celebrated as the beginning of understanding, not a sign of inadequacy.",
-      accentBg: "#105666",
-      textColor: "#F7F4D5",
+      accentBg: "#F8DCCB",
+      textColor: "#35130D",
     },
     {
       icon: Target,
@@ -76,8 +76,8 @@ export default function AboutPage() {
       tagline: "A messy working prototype beats 100 watched tutorials.",
       description:
         "Tutorial consumption gives an illusion of competence. We prioritize writing broken code, debugging compiler errors, and deploying real systems right from semester one.",
-      accentBg: "#839958",
-      textColor: "#0A3323",
+      accentBg: "#C83E0A",
+      textColor: "#FFF1E8",
     },
     {
       icon: Users,
@@ -85,8 +85,8 @@ export default function AboutPage() {
       tagline: "Passing the torch is our sacred campus duty.",
       description:
         "The bridge between college batches is the soul of engineering. Every junior guided by Inspivia pledges to mentor the incoming batch once they become experts.",
-      accentBg: "#0A3323",
-      textColor: "#F7F4D5",
+      accentBg: "#FFF1E8",
+      textColor: "#35130D",
     },
     {
       icon: Award,
@@ -94,8 +94,8 @@ export default function AboutPage() {
       tagline: "Building creators, inventors, and patent holders.",
       description:
         "We don't teach students to pass exams. We teach students how to formulate non-obvious engineering ideas, protect intellectual property, and lead technical breakthroughs.",
-      accentBg: "#D3968C",
-      textColor: "#0A3323",
+      accentBg: "#E84B0B",
+      textColor: "#FFF1E8",
     },
   ];
 
@@ -210,7 +210,7 @@ export default function AboutPage() {
         {/* ========================================================
             2. CINEMATIC SIDE-ENTERING FLASHCARD TIMELINE
             ======================================================== */}
-        <section className="py-28 md:py-36 bg-[#072419] relative border-b border-beige/10">
+        <section className="py-28 md:py-36 bg-[#F8DCCB] relative border-b border-beige/10">
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
               <span className="text-xs font-mono uppercase tracking-widest text-moss-green font-bold block mb-3">
@@ -384,18 +384,18 @@ export default function AboutPage() {
         {/* ========================================================
             5. DEDICATED SECTION: OUR APPROACH
             ======================================================== */}
-        <section className="py-28 md:py-36 bg-[#F7F4D5] text-[#0A3323] relative border-b border-forest-green/10">
+        <section className="py-28 md:py-36 bg-[#35130D] text-[#FFF1E8] relative border-b border-forest-green/10">
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
               <div className="max-w-3xl">
-                <span className="text-xs font-mono uppercase tracking-widest text-[#839958] font-bold block mb-3">
+                <span className="text-xs font-mono uppercase tracking-widest text-[#C83E0A] font-bold block mb-3">
                   Methodology & Execution
                 </span>
-                <h2 className="text-3xl md:text-5xl font-serif font-bold text-[#0A3323]">
-                  Our <span className="italic text-[#105666]">Approach</span> to Transforming Students into Builders.
+                <h2 className="text-3xl md:text-5xl font-serif font-bold text-[#FFF1E8]">
+                  Our <span className="italic text-[#F8DCCB]">Approach</span> to Transforming Students into Builders.
                 </h2>
               </div>
-              <p className="text-xs md:text-sm font-mono text-[#0A3323]/70 max-w-xs">
+              <p className="text-xs md:text-sm font-mono text-[#FFF1E8]/70 max-w-xs">
                 The battle-tested framework behind the 100% completion rate of the Super 50 cohort.
               </p>
             </div>
@@ -404,20 +404,20 @@ export default function AboutPage() {
               {approaches.map((app) => (
                 <div
                   key={app.number}
-                  className="rounded-3xl p-8 bg-white/70 border border-[#0A3323]/10 shadow-[0_10px_30px_rgba(10,51,35,0.06)] flex flex-col justify-between hover:-translate-y-1 transition-transform"
+                  className="rounded-3xl p-8 bg-white/70 border border-[#FFF1E8]/10 shadow-[0_10px_30px_rgba(255,241,232,0.06)] flex flex-col justify-between hover:-translate-y-1 transition-transform"
                 >
                   <div>
-                    <span className="text-2xl font-serif italic font-bold text-[#105666] block mb-4">
+                    <span className="text-2xl font-serif italic font-bold text-[#F8DCCB] block mb-4">
                       {app.number}
                     </span>
-                    <h3 className="text-xl font-serif font-bold text-[#0A3323] mb-3">
+                    <h3 className="text-xl font-serif font-bold text-[#FFF1E8] mb-3">
                       {app.title}
                     </h3>
-                    <p className="text-xs md:text-sm text-[#0A3323]/80 leading-relaxed mb-4">
+                    <p className="text-xs md:text-sm text-[#FFF1E8]/80 leading-relaxed mb-4">
                       {app.summary}
                     </p>
                   </div>
-                  <div className="pt-4 border-t border-[#0A3323]/10 text-xs text-[#0A3323]/70 font-sans italic">
+                  <div className="pt-4 border-t border-[#FFF1E8]/10 text-xs text-[#FFF1E8]/70 font-sans italic">
                     {app.detail}
                   </div>
                 </div>
@@ -429,7 +429,7 @@ export default function AboutPage() {
         {/* ========================================================
             6. DEDICATED SECTION: CORE VALUES
             ======================================================== */}
-        <section className="py-28 md:py-36 bg-[#072419] text-beige relative">
+        <section className="py-28 md:py-36 bg-[#F8DCCB] text-beige relative">
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <div className="text-center max-w-3xl mx-auto mb-20">
               <span className="text-xs font-mono uppercase tracking-widest text-moss-green font-bold block mb-3">
@@ -457,8 +457,8 @@ export default function AboutPage() {
                         <div
                           className="w-12 h-12 rounded-2xl flex items-center justify-center font-bold shadow-md"
                           style={{
-                            backgroundColor: val.textColor === "#0A3323" ? "#0A3323" : "#F7F4D5",
-                            color: val.textColor === "#0A3323" ? "#F7F4D5" : "#0A3323",
+                            backgroundColor: val.textColor === "#FFF1E8" ? "#FFF1E8" : "#35130D",
+                            color: val.textColor === "#FFF1E8" ? "#35130D" : "#FFF1E8",
                           }}
                         >
                           <Icon className="w-6 h-6" />

@@ -46,7 +46,7 @@ const COLLABORATION_CIRCLES: CollaborationCircle[] = [
     expertLead: "Archi Gupta",
     description:
       "A hands-on circle sharing breadboard schematics, C++ FreeRTOS task schedulers, and edge telemetry pipelines.",
-    accentColor: "#839958",
+    accentColor: "#C83E0A",
     tags: ["ESP32", "FreeRTOS", "MQTT", "Hardware"],
   },
   {
@@ -57,7 +57,7 @@ const COLLABORATION_CIRCLES: CollaborationCircle[] = [
     expertLead: "Oorja Tiwari",
     description:
       "Peer review for convolutional neural networks, model optimization, dataset curation, and reproducible research.",
-    accentColor: "#D3968C",
+    accentColor: "#E84B0B",
     tags: ["PyTorch", "FastAPI", "Docker", "Inference"],
   },
   {
@@ -68,7 +68,7 @@ const COLLABORATION_CIRCLES: CollaborationCircle[] = [
     expertLead: "Pratiksha Khare",
     description:
       "Mastering modern web architecture, clean API contracts, state management, and deploying live production applications.",
-    accentColor: "#105666",
+    accentColor: "#F8DCCB",
     tags: ["Next.js", "TypeScript", "Tailwind", "Vercel"],
   },
   {
@@ -79,7 +79,7 @@ const COLLABORATION_CIRCLES: CollaborationCircle[] = [
     expertLead: "Satvi Shukla",
     description:
       "Demystifying digital signal processing chips, finite state machines, and writing synthesis-ready Verilog testbenches.",
-    accentColor: "#839958",
+    accentColor: "#C83E0A",
     tags: ["Verilog", "Vivado", "FPGA", "DSP"],
   },
   {
@@ -90,7 +90,7 @@ const COLLABORATION_CIRCLES: CollaborationCircle[] = [
     expertLead: "Wallabhi Saxena",
     description:
       "Helping undergraduate students draft formal patent claims and novel technical disclosures around their prototypes.",
-    accentColor: "#D3968C",
+    accentColor: "#E84B0B",
     tags: ["Patents", "Novelty", "Prior Art", "Research"],
   },
 ];
@@ -293,7 +293,7 @@ export default function CommunityPage() {
           {/* ========================================================
               4. EVENTS & KNOWLEDGE SHARING SECTION
               ======================================================== */}
-          <section className="mb-24 p-8 md:p-12 rounded-3xl bg-[#08291c] border border-beige/15 shadow-xl">
+          <section className="mb-24 p-8 md:p-12 rounded-3xl bg-[#FBE6DA] border border-beige/15 shadow-xl">
             <div className="max-w-2xl mb-8">
               <span className="text-xs font-mono uppercase tracking-widest text-rosy-brown font-bold block mb-2">
                 Calendar &amp; Workshops

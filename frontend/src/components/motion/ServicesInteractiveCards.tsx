@@ -67,10 +67,10 @@ export const DETAILED_SERVICES: ServiceCardData[] = [
     ],
     actionLink: "/contact",
     actionText: "Get in Touch",
-    bgToken: "#105666",
-    textColor: "#F7F4D5",
-    accentToken: "#D3968C",
-    borderToken: "rgba(247, 244, 213, 0.2)",
+    bgToken: "#F8DCCB",
+    textColor: "#35130D",
+    accentToken: "#E84B0B",
+    borderToken: "rgba(53,19,13, 0.2)",
     tagline: "DIRECTION OVER DISTRACTION",
     stats: [
       { label: "Completion Rate", value: "94%" },
@@ -101,10 +101,10 @@ export const DETAILED_SERVICES: ServiceCardData[] = [
     ],
     actionLink: "/contact",
     actionText: "Get in Touch",
-    bgToken: "#839958",
-    textColor: "#0A3323",
-    accentToken: "#0A3323",
-    borderToken: "rgba(10, 51, 35, 0.25)",
+    bgToken: "#C83E0A",
+    textColor: "#FFF1E8",
+    accentToken: "#FFF1E8",
+    borderToken: "rgba(255,241,232, 0.25)",
     tagline: "EMPATHY OVER ISOLATION",
     stats: [
       { label: "Super 50 Leads", value: "1:1 Ratio" },
@@ -135,10 +135,10 @@ export const DETAILED_SERVICES: ServiceCardData[] = [
     ],
     actionLink: "/contact",
     actionText: "Get in Touch",
-    bgToken: "#0A3323",
-    textColor: "#F7F4D5",
-    accentToken: "#D3968C",
-    borderToken: "rgba(211, 150, 140, 0.4)",
+    bgToken: "#FFF1E8",
+    textColor: "#35130D",
+    accentToken: "#E84B0B",
+    borderToken: "rgba(232,75,11, 0.4)",
     tagline: "INTELLIGENCE ON DEMAND",
     stats: [
       { label: "Availability", value: "24/7" },
@@ -169,10 +169,10 @@ export const DETAILED_SERVICES: ServiceCardData[] = [
     ],
     actionLink: "/contact",
     actionText: "Get in Touch",
-    bgToken: "#D3968C",
-    textColor: "#0A3323",
-    accentToken: "#0A3323",
-    borderToken: "rgba(10, 51, 35, 0.3)",
+    bgToken: "#E84B0B",
+    textColor: "#FFF1E8",
+    accentToken: "#FFF1E8",
+    borderToken: "rgba(255,241,232, 0.3)",
     tagline: "PROOF OVER THEORY",
     stats: [
       { label: "Curated Projects", value: "500+ Shipped" },
@@ -307,7 +307,7 @@ function InteractiveServiceFlashcard({
       >
         {/* Subtle Architectural Grid Lines in Card Background */}
         <div className="absolute inset-0 pointer-events-none opacity-5">
-          <div className="w-full h-full bg-[radial-gradient(#F7F4D5_1px,transparent_1px)] [background-size:20px_20px]" />
+          <div className="w-full h-full bg-[radial-gradient(#35130D_1px,transparent_1px)] [background-size:20px_20px]" />
         </div>
 
         {/* Large Decorative Watermark in Corner */}
@@ -324,8 +324,8 @@ function InteractiveServiceFlashcard({
             <div
               className="w-12 h-12 rounded-2xl flex items-center justify-center shadow-lg font-bold transition-transform duration-300 group-hover:scale-105"
               style={{
-                backgroundColor: service.textColor === "#0A3323" ? "#0A3323" : "#F7F4D5",
-                color: service.textColor === "#0A3323" ? "#F7F4D5" : "#0A3323",
+                backgroundColor: service.textColor === "#FFF1E8" ? "#FFF1E8" : "#35130D",
+                color: service.textColor === "#FFF1E8" ? "#35130D" : "#FFF1E8",
               }}
             >
               {service.id === "roadmaps" && <Compass className="w-6 h-6" />}
@@ -381,7 +381,7 @@ function InteractiveServiceFlashcard({
                   <CheckCircle2
                     className="w-4 h-4 shrink-0 mt-0.5"
                     style={{
-                      color: service.textColor === "#0A3323" ? "#0A3323" : "#839958",
+                      color: service.textColor === "#FFF1E8" ? "#FFF1E8" : "#C83E0A",
                     }}
                   />
                   <span className="opacity-90">{feature}</span>
@@ -429,8 +429,8 @@ function InteractiveServiceFlashcard({
               href={service.actionLink}
               className="px-6 py-3 rounded-full font-bold text-xs uppercase tracking-wider transition-all flex items-center gap-2 shadow-lg hover:scale-105"
               style={{
-                backgroundColor: service.textColor === "#0A3323" ? "#0A3323" : "#D3968C",
-                color: service.textColor === "#0A3323" ? "#F7F4D5" : "#0A3323",
+                backgroundColor: service.textColor === "#FFF1E8" ? "#FFF1E8" : "#E84B0B",
+                color: service.textColor === "#FFF1E8" ? "#35130D" : "#FFF1E8",
               }}
             >
               <span>{service.actionText}</span>
@@ -476,10 +476,10 @@ function AICompanionGlowingOrbVisual({ textColor }: { textColor: string }) {
 
         {/* Ethereal Glowing Spherical Body */}
         <div
-          className="w-28 h-28 rounded-full relative shadow-[0_0_50px_rgba(211,150,140,0.65)] flex items-center justify-center overflow-hidden animate-pulse-subtle"
+          className="w-28 h-28 rounded-full relative shadow-[0_0_50px_rgba(232,75,11,0.65)] flex items-center justify-center overflow-hidden animate-pulse-subtle"
           style={{
             background:
-              "radial-gradient(circle at 35% 35%, #F7F4D5 0%, #D3968C 45%, #105666 85%, #0A3323 100%)",
+              "radial-gradient(circle at 35% 35%, #35130D 0%, #E84B0B 45%, #F8DCCB 85%, #FFF1E8 100%)",
           }}
         >
           {/* Inner Light Core Sheen */}
@@ -491,7 +491,7 @@ function AICompanionGlowingOrbVisual({ textColor }: { textColor: string }) {
 
         {/* Orbiting Particle 1 */}
         <div className="absolute inset-0 animate-spin-slow pointer-events-none">
-          <div className="w-3 h-3 rounded-full bg-moss-green shadow-[0_0_12px_#839958] absolute top-1 left-1/2 -translate-x-1/2" />
+          <div className="w-3 h-3 rounded-full bg-moss-green shadow-[0_0_12px_#C83E0A] absolute top-1 left-1/2 -translate-x-1/2" />
         </div>
 
         {/* Orbiting Particle 2 */}
@@ -499,7 +499,7 @@ function AICompanionGlowingOrbVisual({ textColor }: { textColor: string }) {
           className="absolute inset-0 pointer-events-none"
           style={{ animation: "spin 14s linear infinite reverse" }}
         >
-          <div className="w-2.5 h-2.5 rounded-full bg-rosy-brown shadow-[0_0_10px_#D3968C] absolute bottom-2 left-1/2 -translate-x-1/2" />
+          <div className="w-2.5 h-2.5 rounded-full bg-rosy-brown shadow-[0_0_10px_#E84B0B] absolute bottom-2 left-1/2 -translate-x-1/2" />
         </div>
       </div>
 
@@ -529,10 +529,10 @@ function AICompanionGlowingOrbVisual({ textColor }: { textColor: string }) {
  */
 function RoadmapInteractiveVisual({ textColor }: { textColor: string }) {
   const steps = [
-    { num: "01", name: "Foundation & Setup", status: "Completed", color: "#839958" },
-    { num: "02", name: "Architecture & Schemas", status: "Active Sprint", color: "#D3968C" },
-    { num: "03", name: "Hardware / API Integration", status: "Upcoming", color: "#F7F4D5" },
-    { num: "04", name: "Deployment & Patent Docs", status: "Upcoming", color: "#F7F4D5" },
+    { num: "01", name: "Foundation & Setup", status: "Completed", color: "#C83E0A" },
+    { num: "02", name: "Architecture & Schemas", status: "Active Sprint", color: "#E84B0B" },
+    { num: "03", name: "Hardware / API Integration", status: "Upcoming", color: "#35130D" },
+    { num: "04", name: "Deployment & Patent Docs", status: "Upcoming", color: "#35130D" },
   ];
 
   return (
@@ -565,8 +565,8 @@ function RoadmapInteractiveVisual({ textColor }: { textColor: string }) {
             <span
               className="text-[10px] font-mono px-2 py-0.5 rounded"
               style={{
-                backgroundColor: st.status === "Active Sprint" ? "#D3968C" : "rgba(255,255,255,0.08)",
-                color: st.status === "Active Sprint" ? "#0A3323" : "inherit",
+                backgroundColor: st.status === "Active Sprint" ? "#E84B0B" : "rgba(255,255,255,0.08)",
+                color: st.status === "Active Sprint" ? "#FFF1E8" : "inherit",
               }}
             >
               {st.status}
@@ -811,8 +811,8 @@ function ServiceDetailModal({
             href={service.actionLink}
             className="w-full sm:w-auto px-8 py-3.5 rounded-full font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-xl hover:scale-105 transition-all"
             style={{
-              backgroundColor: service.textColor === "#0A3323" ? "#0A3323" : "#D3968C",
-              color: service.textColor === "#0A3323" ? "#F7F4D5" : "#0A3323",
+              backgroundColor: service.textColor === "#FFF1E8" ? "#FFF1E8" : "#E84B0B",
+              color: service.textColor === "#FFF1E8" ? "#35130D" : "#FFF1E8",
             }}
           >
             <span>{service.actionText}</span>

@@ -42,7 +42,7 @@ export const DOMAIN_ROADMAPS: DomainRoadmap[] = [
     totalWeeks: 10,
     targetYear: "1st & 2nd Year",
     iconName: "Globe",
-    accentColor: "#D3968C",
+    accentColor: "#E84B0B",
     phases: [
       {
         phaseNumber: 1,
@@ -140,7 +140,7 @@ export const DOMAIN_ROADMAPS: DomainRoadmap[] = [
     totalWeeks: 12,
     targetYear: "1st, 2nd & 3rd Year",
     iconName: "BrainCircuit",
-    accentColor: "#105666",
+    accentColor: "#F8DCCB",
     phases: [
       {
         phaseNumber: 1,
@@ -228,7 +228,7 @@ export const DOMAIN_ROADMAPS: DomainRoadmap[] = [
     totalWeeks: 10,
     targetYear: "1st, 2nd & 3rd Year",
     iconName: "Cpu",
-    accentColor: "#839958",
+    accentColor: "#C83E0A",
     phases: [
       {
         phaseNumber: 1,
@@ -296,7 +296,7 @@ export const DOMAIN_ROADMAPS: DomainRoadmap[] = [
     totalWeeks: 10,
     targetYear: "1st, 2nd & 3rd Year",
     iconName: "Layers",
-    accentColor: "#105666",
+    accentColor: "#F8DCCB",
     phases: [
       {
         phaseNumber: 1,
