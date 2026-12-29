@@ -167,9 +167,7 @@ export default function CommunityPage() {
               </span>
             </h1>
 
-            <p className="text-base sm:text-lg md:text-xl text-beige/85 font-sans leading-relaxed mb-8 max-w-2xl">
-              Engineering school shouldn't be an isolated struggle. Join hundreds of students collaborating across disciplines, reviewing code with expert mentors, and shipping verified proof of work.
-            </p>
+            
 
             <div className="flex flex-wrap items-center gap-6 text-xs font-mono text-beige/65">
               <span className="flex items-center gap-1.5">
