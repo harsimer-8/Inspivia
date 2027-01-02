@@ -114,7 +114,7 @@ export default function Footer() {
         </div>
 
         {/* Large Typographic Lowercase Watermark */}
-        <div className="py-12 select-none overflow-hidden flex justify-center opacity-10">
+        <div className="py-12 select-none overflow-hidden flex justify-center opacity-60">
           <span className="text-6xl sm:text-8xl md:text-9xl font-serif font-black tracking-tight text-stroke-beige lowercase">
             inspivia
           </span>

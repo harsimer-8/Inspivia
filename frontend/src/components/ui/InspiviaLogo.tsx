@@ -36,7 +36,7 @@ export default function InspiviaLogo({
 
   const content = (
     <div className={`inline-flex items-center gap-3 select-none ${className}`}>
-      <img src="/logo.png" alt="" width={iconDimensions} height={iconDimensions} className="shrink-0 object-contain" />
+      <img src="/mark.png" alt="" width={iconDimensions} height={iconDimensions} className="shrink-0 object-contain mix-blend-multiply" />
 
       {showWordmark && (
         <span

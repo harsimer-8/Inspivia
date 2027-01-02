@@ -13,6 +13,8 @@ export const NAV_LINKS = [
   { href: "/work", label: "Our Work" },
   { href: "/team", label: "Our Team" },
   { href: "/community", label: "Community" },
+  { href: "/webinars", label: "Webinars" },
+  { href: "/plans", label: "Plans" },
   { href: "/contact", label: "Contact Us" },
 ];
 
@@ -38,8 +40,10 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
+            className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        mobileMenuOpen
+          ? "py-3 bg-forest-green border-b border-beige/10"
+          : scrolled
           ? "py-3 bg-forest-green/85 backdrop-blur-md border-b border-beige/10 shadow-lg"
           : "py-6 bg-transparent"
       }`}
@@ -50,7 +54,7 @@ export default function Navbar() {
 
         {/* Desktop Navigation Links */}
         <nav
-          className="hidden lg:flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-midnight-green/35 border border-beige/15 backdrop-blur-md"
+          className="hidden xl:flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-midnight-green/35 border border-beige/15 backdrop-blur-md"
           aria-label="Main Navigation"
         >
           {NAV_LINKS.map((link) => {
@@ -74,7 +78,7 @@ export default function Navbar() {
         {/* Mobile Hamburger Toggle */}
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="lg:hidden p-2 rounded-xl bg-midnight-green/40 border border-beige/15 text-beige hover:text-rosy-brown transition-colors"
+          className="xl:hidden p-2 rounded-xl bg-midnight-green/40 border border-beige/15 text-beige hover:text-rosy-brown transition-colors"
           aria-label="Toggle navigation menu"
           aria-expanded={mobileMenuOpen}
         >
@@ -84,8 +88,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer Overlay */}
       {mobileMenuOpen && (
-        <div className="lg:hidden fixed inset-0 top-[68px] bg-forest-green/95 backdrop-blur-xl border-t border-beige/10 z-40 p-6 flex flex-col justify-between overflow-y-auto">
-          <nav className="space-y-3 pt-4">
+          <div className="xl:hidden absolute left-0 right-0 top-full h-[calc(100dvh-100%)] bg-forest-green p-6 overflow-y-auto">          <nav className="space-y-3 pt-4">
             {NAV_LINKS.map((link) => {
               const isActive = pathname === link.href;
               return (

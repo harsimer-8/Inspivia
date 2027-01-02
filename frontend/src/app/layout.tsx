@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Manrope, Syne, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import CustomCursor from "@/components/ui/CustomCursor";
+import LogoIntro from "@/components/ui/LogoIntro";
 import SmoothScroll from "@/components/ui/SmoothScroll";
 
 const manrope = Manrope({
@@ -59,6 +60,7 @@ export default function RootLayout({
 
         {/* Precision Custom Cursor */}
         <CustomCursor />
+        <LogoIntro />
 
         {/* Lenis Smooth Scroll Manager */}
         <SmoothScroll>
