@@ -5,6 +5,8 @@ import HeroCanvas from "@/components/canvas/HeroCanvas";
 import SignatureFlashcards from "@/components/motion/SignatureFlashcards";
 import InspiviaJourney from "@/components/motion/InspiviaJourney";
 import HorizontalProjectSlider from "@/components/motion/HorizontalProjectSlider";
+import HeroHeading from "@/components/motion/HeroHeading";
+import Slider from "@/components/motion/Slider";
 import InspiviaLogo from "@/components/ui/InspiviaLogo";
 import { PLATFORM_STATS, FOUR_SERVICES, BRAND_INFO } from "@/data/inspiviaData";
 import { AUTHENTIC_TESTIMONIALS } from "@/data/testimonialsData";
@@ -24,7 +26,6 @@ import {
 } from "lucide-react";
 
 export default function HomePage() {
-  const highlightTestimonials = AUTHENTIC_TESTIMONIALS.slice(0, 6);
 
   return (
     <>
@@ -50,12 +51,7 @@ export default function HomePage() {
               </div>
 
               {/* Main Headline with Layered Typography */}
-              <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-serif font-black tracking-tight leading-[1.05] text-beige mb-6">
-                Don't Just Learn.{" "}
-                <span className="italic font-normal text-rosy-brown block">
-                  Build With Direction.
-                </span>
-              </h1>
+              <HeroHeading />
 
               {/* Mission Statement Intro */}
               <p className="text-base sm:text-lg md:text-xl text-beige/85 font-sans leading-relaxed mb-10 max-w-2xl">
@@ -91,6 +87,13 @@ export default function HomePage() {
               </div>
             </div>
           </div>
+        </section>
+
+        <section className="py-20 px-6 max-w-3xl mx-auto w-full">
+          <h2 className="text-3xl font-serif font-bold mb-6">What students say</h2>
+          <Slider auto={5000} items={AUTHENTIC_TESTIMONIALS.slice(0, 8).map((t) => (
+            <figure key={t.id}><blockquote>{t.feedback}</blockquote><figcaption className="mt-4 font-bold">{t.name}, {t.course}</figcaption></figure>
+          ))} />
         </section>
 
         {/* ========================================================
@@ -298,74 +301,6 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ========================================================
-            7. AUTHENTIC COMMUNITY TESTIMONIALS
-            ======================================================== */}
-        <section id="community" className="py-28 md:py-36 bg-forest-green relative">
-          <div className="max-w-7xl mx-auto px-6 lg:px-12">
-            <div className="text-center max-w-3xl mx-auto mb-16">
-              <span className="text-xs font-mono uppercase tracking-widest text-moss-green font-bold block mb-3">
-                Student Voices & Proof
-              </span>
-              <h2 className="text-3xl md:text-5xl font-serif font-bold text-beige mb-4">
-                What Our Super 50 Students Say.
-              </h2>
-              <p className="text-sm md:text-base text-beige/75">
-                Every testimonial is genuine, documented from real engineering students guided by founder Wallabhi Saxena and expert leads.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {highlightTestimonials.map((t) => (
-                <div
-                  key={t.id}
-                  className="rounded-3xl p-7 bg-midnight-green/30 border border-beige/10 hover:border-rosy-brown/40 transition-all duration-300 flex flex-col justify-between"
-                >
-                  <div>
-                    <div className="flex items-center justify-between mb-4">
-                      <div className="flex items-center gap-3">
-                        <div className="w-10 h-10 rounded-full bg-rosy-brown/20 border border-rosy-brown/40 text-rosy-brown font-serif font-bold flex items-center justify-center text-sm">
-                          {t.name[0]}
-                        </div>
-                        <div>
-                          <h4 className="text-sm font-bold text-beige">{t.name}</h4>
-                          <p className="text-[11px] font-mono text-moss-green">
-                            {t.course} ({t.year})
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <p className="text-xs md:text-sm text-beige/85 leading-relaxed italic mb-6">
-                      "{t.feedback}"
-                    </p>
-                  </div>
-
-                  <div className="pt-4 border-t border-beige/10 flex flex-wrap gap-1.5">
-                    {t.interests.map((int, iIdx) => (
-                      <span
-                        key={iIdx}
-                        className="text-[10px] font-mono px-2 py-0.5 rounded bg-black/20 text-beige/70"
-                      >
-                        {int}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-12 text-center">
-              <a
-                href="/community"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-beige/20 text-beige text-xs font-mono uppercase tracking-wider hover:border-rosy-brown hover:text-rosy-brown transition-colors"
-              >
-                <span>Explore Student Testimonials & Feedback Deck</span>
-                <ArrowRight className="w-4 h-4" />
-              </a>
-            </div>
-          </div>
-        </section>
 
         {/* ========================================================
             8. FINAL IMMERSIVE CALL TO ACTION

@@ -349,6 +349,18 @@ export const TEAM_MEMBERS: TeamMember[] = [
     isFounder: true,
   },
   {
+    id: "mentor-Data Science",
+    name: "Shaily Gupta",
+    role: "Lead Data Science Mentor",
+    designation: "Head of Data Analytics & Machine Learning",
+    discipline: "Python, Machine Learning & Statistics",
+    bio: "Leads hands-on workshops in data analysis, machine learning, and statistical modeling.",
+    initials: "SG",
+    linkedIn: "https://www.linkedin.com",
+    bgToken: "#FFF1E8",
+    accentToken: "#C83E0A",
+  },
+  {
     id: "mentor-aiml",
     name: "Oorja Tiwari",
     role: "Expert Mentor Lead",

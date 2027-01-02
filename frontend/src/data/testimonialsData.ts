@@ -10,12 +10,13 @@ export interface StudentTestimonial {
 export const AUTHENTIC_TESTIMONIALS: StudentTestimonial[] = [
   {
     id: 1,
-    name: "Unnati Trivedi",
-    course: "B.Tech EEE",
-    year: "1st Year",
-    feedback: "I am above and beyond happy to be a part of community that helps each other to grow together. I like how different students have different ideas to solve real life problems and how we all brainstorm to solve these problems with the guidance of our mentor Wallabhi Saxena and domain experts who keep track of our progress. To be very honest I didn't think I could make or think something in my first year, but I did and I am very grateful for that.",
-    interests: ["Electronics", "Problem Solving", "Real-World Projects"],
+    name: "Shaily Gupta",
+    course: "B.Tech Computer Science",
+    year: "3rd Year",
+    feedback: "Your guidance and constant support have truly made a big difference in our journey. You don’t just teach — you inspire us to believe in ourselves and push beyond our limits. Thank you for putting so much effort into helping us grow.",
+    interests: ["AI-ML Domain"],
   },
+  
   {
     id: 2,
     name: "Archi Gupta",
@@ -170,11 +171,11 @@ export const AUTHENTIC_TESTIMONIALS: StudentTestimonial[] = [
   },
   {
     id: 21,
-    name: "Shaily Gupta",
-    course: "B.Tech",
-    year: "3rd Year",
-    feedback: "Your guidance and constant support have truly made a big difference in our journey. You don’t just teach — you inspire us to believe in ourselves and push beyond our limits. Thank you for putting so much effort into helping us grow.",
-    interests: ["AI-ML Domain"],
+    name: "Unnati Trivedi",
+    course: "B.Tech EEE",
+    year: "1st Year",
+    feedback: "I am above and beyond happy to be a part of community that helps each other to grow together. I like how different students have different ideas to solve real life problems and how we all brainstorm to solve these problems with the guidance of our mentor Wallabhi Saxena and domain experts who keep track of our progress. To be very honest I didn't think I could make or think something in my first year, but I did and I am very grateful for that.",
+    interests: ["Electronics", "Problem Solving", "Real-World Projects"],
   },
   {
     id: 22,
